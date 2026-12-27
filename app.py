@@ -299,7 +299,7 @@ def render_prediction_result(prediction: int, probability_survived: float, passe
                 }
             ]
         )
-        st.dataframe(summary_df, hide_index=True, use_container_width=True)
+        st.dataframe(summary_df, hide_index=True, width="stretch")
 
 
 # ---------------------------------------------------------------------------
@@ -412,7 +412,7 @@ def main() -> None:
             submitted = st.form_submit_button(
                 "Predict Survival",
                 type="primary",
-                use_container_width=True,
+                width="stretch",
             )
 
     # Handle form submission safely
